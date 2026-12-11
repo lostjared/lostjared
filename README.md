@@ -13,6 +13,8 @@ Visit my [YouTube Channel](https://youtube.com/+JaredBruni) channel for demonstr
 
 ## Featured Projects
 
+- [C and C++ Programming Notes](https://lostsidedead.biz/source/) - Notes from Years worth of reading Programming books, all formatted in a nice web page.
+
 - **MXVK** - Cross-platform C++ Vulkan Game Engine
   
   Documentation:
